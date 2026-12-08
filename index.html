@@ -14,90 +14,84 @@
     //  WORKSHOP TEMPLATE CONFIG — Edit your details once here!
     // =========================================================================
     const PROFILE = {
-      firstName: "Your",
-      lastName: "Name",
-      handle: "yourname",              // Displays as yourname.dev in nav & footer
-      brandMark: "y.",                 // Small icon mark next to your handle
-      initials: "YN",                  // 2 letters shown in the About avatar
+      firstName: "Nandana",
+      lastName: "Kishor",
+      handle: "NandanaKishor",              // Displays as yourname.dev in nav & footer
+      brandMark: "N.",                 // Small icon mark next to your handle
+      initials: "NK",                  // 2 letters shown in the About avatar
 
       role: "Computer Science Student",
-      location: "Your City, Country",
-      college: "Year · Your College",
+      location: "Kollam, India",
+      college: "2nd Year · TKM College of Engineering",
       year: "2026",
-      bio: "A student and developer interested in building useful software, exploring emerging technologies, and sharpening my craft. Replace these details in the PROFILE config at the top of index.html.",
+      bio: "Second-year Computer Science student at TKM College of Engineering. I enjoy building practical projects, planning ahead, and learning something new every day.",
 
       typedPhrases: [
-        "I build thoughtful experiences.",
-        "I turn ideas into interfaces.",
-        "I make the complex feel simple."
+        "I build practical projects.",
+        "I learn by building.",
+        "I turn ideas into working software."
       ],
 
-      email: "you@example.com",
-      github: "https://github.com/yourusername",
-      linkedin: "https://linkedin.com/in/yourusername",
-      instagram: "https://instagram.com/yourusername",
+      email: "nandanakishor07@gmail.com",
+      github: "https://github.com/nandanakishor07",
+      linkedin: "https://www.linkedin.com/in/nandana-kishor-15a8253b1",
+      instagram: "",
 
       skills: [
-        "HTML",
-        "CSS",
-        "JavaScript",
+        "Java",
         "Python",
         "C",
-        "Java",
+        "HTML",
+        "SQL",
+        "SQLite",
+        "Java Swing",
+        "Arduino Uno",
         "Git",
         "GitHub",
-        "VS Code",
-        "Framework / Library",
-        "Database / Tool",
-        "Core CS Subject"
+        "Event Planning",
+        "Team Coordination"
       ],
 
       projects: [
         {
-          title: "Project Title 1",
-          description: "Add a short summary of your first project, what problem it solves, and what you built.",
-          tags: ["HTML", "CSS", "JavaScript"],
-          url: "https://github.com/yourusername/project-1"
+          title: "Smart Finance Planner",
+          description: "A Java desktop application that estimates the inflation-adjusted cost of a savings goal and works out the monthly savings needed to reach it. Built with a Swing interface and an SQLite database, using AI coding tools.",
+          tags: ["Java", "Swing", "SQLite"],
+          url: "https://github.com/nandanakishor07/javaproject"
         },
         {
-          title: "Project Title 2",
-          description: "Add a short summary of your second project, key features, or what you learned.",
-          tags: ["Python", "ML", "Data"],
-          url: "https://github.com/yourusername/project-2"
-        },
-        {
-          title: "Project Title 3",
-          description: "Add a short summary of your third project, tools used, or final outcome.",
-          tags: ["React", "Node.js", "API"],
-          url: "https://github.com/yourusername/project-3"
+          title: "Smart Restaurant Seat Occupancy System",
+          description: "An Arduino Uno based system that detects whether restaurant seats are occupied, built as my Idea Lab project in the first semester.",
+          tags: ["Arduino Uno", "Hardware"],
+          url: "https://github.com/nandanakishor07"
         }
       ],
 
       aboutHeadline: "Computer Science Student.",
-      aboutSubheadline: "Aspiring Software Developer.",
-      aboutParagraph1: "I’m a student at Your College, interested in web development, AI, and building practical software.",
-      aboutParagraph2: "I enjoy experimenting with new tools, building projects, and learning how technology can solve real-world problems.",
+      aboutSubheadline: "Learning by building.",
+      aboutParagraph1: "I'm a second-year student at TKM College of Engineering, Kollam, studying Computer Science and Engineering.",
+      aboutParagraph2: "I enjoy planning, picking up new tools and building projects, and I take part in campus technical communities such as GDG on Campus, ACM-W and IEI.",
 
       interests: [
         {
           icon: "◈",
           title: "Software Development",
-          description: "Making interfaces expressive, useful, and thoughtfully built."
+          description: "Building practical applications in Java and exploring web development."
         },
         {
           icon: "⌘",
-          title: "Artificial Intelligence",
-          description: "Exploring how emerging tools can support real people."
+          title: "Hardware & Embedded",
+          description: "Trying out hands-on projects with Arduino."
         },
         {
           icon: "▱",
-          title: "Design Systems",
-          description: "Building shared foundations that help good work scale."
+          title: "Community & Events",
+          description: "Planning and running events with campus technical communities."
         },
         {
           icon: "◎",
-          title: "Open Source",
-          description: "Learning in public and giving useful things back."
+          title: "Continuous Learning",
+          description: "Picking up new tools and concepts one step at a time."
         }
       ]
     };
@@ -1053,7 +1047,7 @@
           <span class="gradient" id="hero-last-name">Name</span>
         </h1>
         <div class="typed">
-          <span id="typed">I build thoughtful experiences.</span><span class="caret">|</span>
+          <span id="typed">I build practical projects.</span><span class="caret">|</span>
         </div>
         <p class="intro" id="hero-bio"></p>
         <div class="actions">
@@ -1074,11 +1068,11 @@
         <div class="orbit-dot"></div>
         <div class="float-card card-code">
           // currently exploring
-          <b>Ideas into interfaces<span style="color:#8af0d1">_</span></b>
+          <b>Ideas into projects<span style="color:#8af0d1">_</span></b>
         </div>
         <div class="float-card card-stack">
           TOOLKIT
-          <div class="stack-icons"><i>JS</i><i>R</i><i>⌘</i><i>✦</i></div>
+          <div class="stack-icons"><i>J</i><i>Py</i><i>C</i><i>⌘</i></div>
         </div>
         <div class="visual-label">Curiosity in orbit · 001</div>
       </div>
@@ -1203,7 +1197,14 @@
     document.getElementById('projects-github').href = PROFILE.github;
     document.getElementById('social-github').href = PROFILE.github;
     document.getElementById('social-linkedin').href = PROFILE.linkedin;
-    document.getElementById('social-instagram').href = PROFILE.instagram;
+
+    // Instagram: hide the button when no link is given
+    const ig = document.getElementById('social-instagram');
+    if (PROFILE.instagram) {
+      ig.href = PROFILE.instagram;
+    } else {
+      ig.style.display = 'none';
+    }
 
     // Skills
     const skillsList = document.getElementById('skills-list');
